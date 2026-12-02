@@ -1,0 +1,334 @@
+{
+  "model": "Qwen2.5-VL-7B",
+  "model_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "layers": {
+    "n_layers": 28,
+    "reference": 16,
+    "steered": [
+      14,
+      15,
+      16,
+      17
+    ]
+  },
+  "selected": {
+    "quantile": 0.9,
+    "alpha": 4.0,
+    "thresholds": {
+      "14": 0.12859028577804565,
+      "15": 0.12414548546075821,
+      "16": 0.12420046329498291,
+      "17": 0.12212561070919037
+    },
+    "random_thresholds": {
+      "14": 0.028472499921917915,
+      "15": 0.028118472546339035,
+      "16": 0.027238423004746437,
+      "17": 0.02529880404472351
+    },
+    "meets_constraints": true,
+    "reduces_calibration_chair": false,
+    "n_captions": 200,
+    "n_binary": 200,
+    "selection_rule": "min CHAIR_i s.t. F1 >= base-1pt and recall >= 0.9*base (gate_cal images)",
+    "calibration": {
+      "F1": 93.6842105263158,
+      "CHAIR_i": 11.331444759206798,
+      "CHAIR_s": 17.5,
+      "Recall": 50.86805555555556
+    },
+    "base_calibration": {
+      "F1": 93.6842105263158,
+      "CHAIR_i": 11.299435028248588,
+      "CHAIR_s": 18.5,
+      "Recall": 51.388888888888886
+    }
+  },
+  "heldout_auroc_center": {
+    "dom": 0.8778767492263939,
+    "random": 0.5403841094448829
+  },
+  "official_chair": [
+    {
+      "method": "Base",
+      "n": 500,
+      "CHAIR_s": 20.599999999999998,
+      "CHAIR_i": 5.327736519212141,
+      "Recall": 46.85767097966728
+    },
+    {
+      "method": "DoM-Gated",
+      "n": 500,
+      "CHAIR_s": 21.0,
+      "CHAIR_i": 5.453372055501775,
+      "Recall": 46.534195933456566
+    },
+    {
+      "method": "Random-Gated",
+      "n": 500,
+      "CHAIR_s": 21.0,
+      "CHAIR_i": 5.421103581800581,
+      "Recall": 46.950092421441774
+    }
+  ],
+  "chair_bootstrap": [
+    {
+      "model": "qwen25",
+      "model_name": "Qwen2.5-VL-7B",
+      "reference": "Base",
+      "method": "DoM-Gated",
+      "metric": "CHAIR_i",
+      "n_images": 500,
+      "ref_value": 5.327736519212141,
+      "value": 5.453372055501775,
+      "diff": 0.12563553628963398,
+      "ci_low": -0.45064680657591016,
+      "ci_high": 0.6960670656380551,
+      "p_boot": 0.6836,
+      "family": "vs Base",
+      "p_holm": 0.6836
+    },
+    {
+      "model": "qwen25",
+      "model_name": "Qwen2.5-VL-7B",
+      "reference": "Base",
+      "method": "DoM-Gated",
+      "metric": "CHAIR_s",
+      "n_images": 500,
+      "ref_value": 20.599999999999998,
+      "value": 21.0,
+      "diff": 0.40000000000000213,
+      "ci_low": -2.0,
+      "ci_high": 2.8000000000000007,
+      "p_boot": 0.8204,
+      "family": "vs Base",
+      "p_holm": 0.8204
+    },
+    {
+      "model": "qwen25",
+      "model_name": "Qwen2.5-VL-7B",
+      "reference": "Base",
+      "method": "DoM-Gated",
+      "metric": "Recall",
+      "n_images": 500,
+      "ref_value": 46.85767097966728,
+      "value": 46.53419593345656,
+      "diff": -0.3234750462107243,
+      "ci_low": -1.135873707119473,
+      "ci_high": 0.4697317290860043,
+      "p_boot": 0.4652,
+      "family": "vs Base",
+      "p_holm": 0.9304
+    },
+    {
+      "model": "qwen25",
+      "model_name": "Qwen2.5-VL-7B",
+      "reference": "Base",
+      "method": "Random-Gated",
+      "metric": "CHAIR_i",
+      "n_images": 500,
+      "ref_value": 5.327736519212141,
+      "value": 5.421103581800581,
+      "diff": 0.09336706258843996,
+      "ci_low": -0.07058496490935325,
+      "ci_high": 0.28539036099281584,
+      "p_boot": 0.2888,
+      "family": "vs Base",
+      "p_holm": 0.5776
+    },
+    {
+      "model": "qwen25",
+      "model_name": "Qwen2.5-VL-7B",
+      "reference": "Base",
+      "method": "Random-Gated",
+      "metric": "CHAIR_s",
+      "n_images": 500,
+      "ref_value": 20.599999999999998,
+      "value": 21.0,
+      "diff": 0.40000000000000213,
+      "ci_low": 0.0,
+      "ci_high": 1.0,
+      "p_boot": 0.2704,
+      "family": "vs Base",
+      "p_holm": 0.5408
+    },
+    {
+      "model": "qwen25",
+      "model_name": "Qwen2.5-VL-7B",
+      "reference": "Base",
+      "method": "Random-Gated",
+      "metric": "Recall",
+      "n_images": 500,
+      "ref_value": 46.85767097966728,
+      "value": 46.950092421441774,
+      "diff": 0.09242144177449063,
+      "ci_low": -0.22894035076238559,
+      "ci_high": 0.41398820347231835,
+      "p_boot": 0.63,
+      "family": "vs Base",
+      "p_holm": 0.9304
+    },
+    {
+      "model": "qwen25",
+      "model_name": "Qwen2.5-VL-7B",
+      "reference": "Random-Gated",
+      "method": "DoM-Gated",
+      "metric": "CHAIR_i",
+      "n_images": 500,
+      "ref_value": 5.421103581800581,
+      "value": 5.453372055501775,
+      "diff": 0.03226847370119401,
+      "ci_low": -0.5226628294608088,
+      "ci_high": 0.619685479399416,
+      "p_boot": 0.922,
+      "family": "DoM-Gated vs other",
+      "p_holm": 0.922
+    },
+    {
+      "model": "qwen25",
+      "model_name": "Qwen2.5-VL-7B",
+      "reference": "Random-Gated",
+      "method": "DoM-Gated",
+      "metric": "CHAIR_s",
+      "n_images": 500,
+      "ref_value": 21.0,
+      "value": 21.0,
+      "diff": 0.0,
+      "ci_low": -2.599999999999998,
+      "ci_high": 2.400000000000002,
+      "p_boot": 1.0,
+      "family": "DoM-Gated vs other",
+      "p_holm": 1.0
+    },
+    {
+      "model": "qwen25",
+      "model_name": "Qwen2.5-VL-7B",
+      "reference": "Random-Gated",
+      "method": "DoM-Gated",
+      "metric": "Recall",
+      "n_images": 500,
+      "ref_value": 46.950092421441774,
+      "value": 46.53419593345656,
+      "diff": -0.41589648798521495,
+      "ci_low": -1.178603807796918,
+      "ci_high": 0.36714510451420934,
+      "p_boot": 0.3112,
+      "family": "DoM-Gated vs other",
+      "p_holm": 0.3112
+    }
+  ],
+  "binary": [
+    {
+      "method": "Base",
+      "suite": "POPE",
+      "split": "adversarial",
+      "Accuracy": 84.83333333333334,
+      "F1": 82.77167739492616,
+      "Yes_Ratio": 38.03333333333334,
+      "Invalid": 0,
+      "N": 3000
+    },
+    {
+      "method": "Base",
+      "suite": "POPE",
+      "split": "popular",
+      "Accuracy": 85.5,
+      "F1": 83.40328119038534,
+      "Yes_Ratio": 37.36666666666667,
+      "Invalid": 0,
+      "N": 3000
+    },
+    {
+      "method": "Base",
+      "suite": "POPE",
+      "split": "random",
+      "Accuracy": 86.16666666666667,
+      "F1": 84.04459823144944,
+      "Yes_Ratio": 36.7,
+      "Invalid": 0,
+      "N": 3000
+    },
+    {
+      "method": "Base",
+      "suite": "POPE",
+      "split": "all",
+      "Accuracy": 85.5,
+      "F1": 83.40328119038534,
+      "Yes_Ratio": 37.36666666666667,
+      "Invalid": 0,
+      "N": 9000
+    },
+    {
+      "method": "DoM-Gated",
+      "suite": "POPE",
+      "split": "adversarial",
+      "Accuracy": 84.83333333333334,
+      "F1": 82.77167739492616,
+      "Yes_Ratio": 38.03333333333334,
+      "Invalid": 0,
+      "N": 3000
+    },
+    {
+      "method": "DoM-Gated",
+      "suite": "POPE",
+      "split": "popular",
+      "Accuracy": 85.5,
+      "F1": 83.40328119038534,
+      "Yes_Ratio": 37.36666666666667,
+      "Invalid": 0,
+      "N": 3000
+    },
+    {
+      "method": "DoM-Gated",
+      "suite": "POPE",
+      "split": "random",
+      "Accuracy": 86.16666666666667,
+      "F1": 84.04459823144944,
+      "Yes_Ratio": 36.7,
+      "Invalid": 0,
+      "N": 3000
+    },
+    {
+      "method": "DoM-Gated",
+      "suite": "POPE",
+      "split": "all",
+      "Accuracy": 85.5,
+      "F1": 83.40328119038534,
+      "Yes_Ratio": 37.36666666666667,
+      "Invalid": 0,
+      "N": 9000
+    }
+  ],
+  "answer_changes": [
+    {
+      "suite": "POPE",
+      "method": "DoM-Gated",
+      "questions": 9000,
+      "changed_answers": 0
+    }
+  ],
+  "official_amber": [
+    {
+      "method": "Base",
+      "n": 1004,
+      "generative": 1004,
+      "discriminative": 0,
+      "invalid": 0,
+      "Generative Task | CHAIR": 4.8,
+      "Generative Task | Cover": 63.1,
+      "Generative Task | Hal": 26.6,
+      "Generative Task | Cog": 1.3
+    },
+    {
+      "method": "DoM-Gated",
+      "n": 1004,
+      "generative": 1004,
+      "discriminative": 0,
+      "invalid": 0,
+      "Generative Task | CHAIR": 4.5,
+      "Generative Task | Cover": 63.1,
+      "Generative Task | Hal": 26.1,
+      "Generative Task | Cog": 1.4
+    }
+  ]
+}

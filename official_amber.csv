@@ -1,0 +1,3 @@
+method,n,generative,discriminative,invalid,Generative Task | CHAIR,Generative Task | Cover,Generative Task | Hal,Generative Task | Cog
+Base,1004,1004,0,0,4.8,63.1,26.6,1.3
+DoM-Gated,1004,1004,0,0,4.5,63.1,26.1,1.4

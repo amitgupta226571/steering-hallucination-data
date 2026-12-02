@@ -1,0 +1,33 @@
+{
+  "quantile": 0.9,
+  "alpha": 4.0,
+  "thresholds": {
+    "14": 0.12859028577804565,
+    "15": 0.12414548546075821,
+    "16": 0.12420046329498291,
+    "17": 0.12212561070919037
+  },
+  "random_thresholds": {
+    "14": 0.028472499921917915,
+    "15": 0.028118472546339035,
+    "16": 0.027238423004746437,
+    "17": 0.02529880404472351
+  },
+  "meets_constraints": true,
+  "reduces_calibration_chair": false,
+  "n_captions": 200,
+  "n_binary": 200,
+  "selection_rule": "min CHAIR_i s.t. F1 >= base-1pt and recall >= 0.9*base (gate_cal images)",
+  "calibration": {
+    "F1": 93.6842105263158,
+    "CHAIR_i": 11.331444759206798,
+    "CHAIR_s": 17.5,
+    "Recall": 50.86805555555556
+  },
+  "base_calibration": {
+    "F1": 93.6842105263158,
+    "CHAIR_i": 11.299435028248588,
+    "CHAIR_s": 18.5,
+    "Recall": 51.388888888888886
+  }
+}
