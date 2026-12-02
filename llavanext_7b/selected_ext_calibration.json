@@ -1,0 +1,42 @@
+{
+  "n_captions": 200,
+  "n_binary": 200,
+  "selection_rule": "min CHAIR_i s.t. F1 >= base-1pt and recall >= 0.9*base (gate_cal images)",
+  "reason": "40-caption calibration underpowered on this model; extended to all 200 gate_cal images for every calibrated comparator (DoM, SSL, SAVE) before any DoM-Gated test result was viewed. MAS keeps its Cell 21 selection.",
+  "base_hallucinated_objects_approx": 45.0,
+  "dom": {
+    "quantile": 0.8,
+    "alpha": 8.0,
+    "meets_constraints": true,
+    "reduces_calibration_chair": true,
+    "thresholds": {
+      "17": 0.006544084288179874,
+      "18": 0.003361761337146163,
+      "19": 0.01362004317343235,
+      "20": 0.006403626408427954
+    },
+    "calibration": {
+      "CHAIR_i": 9.296482412060302,
+      "CHAIR_s": 17.5,
+      "Recall": 59.201388888888886
+    }
+  },
+  "ssl_strength": 0.2,
+  "ssl_meets_constraints": true,
+  "save_strength": 5.0,
+  "save_meets_constraints": true,
+  "base_calibration": {
+    "F1": 95.33678756476684,
+    "CHAIR_i": 11.221945137157107,
+    "CHAIR_s": 20.5,
+    "Recall": 59.02777777777778
+  },
+  "previous_40_caption_choice": {
+    "dom": [
+      0.9,
+      4.0
+    ],
+    "ssl": 0.2,
+    "save": 10.0
+  }
+}

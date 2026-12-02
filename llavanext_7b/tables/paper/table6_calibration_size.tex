@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Calibration with 40 vs 200 held-out captions (same images, grid and rule). Base had about 45.0 hallucinated objects in the larger set.}
+\label{tab:table6_calibration_size}
+\begin{tabular}{lrrrrrr}
+\toprule
+Method & Chosen on 40 & CHAIR\_i (40) & Same setting on 200 & Chosen on 200 & CHAIR\_i (200) & Recall (200) \\
+\midrule
+Base & - & 9.76 & 11.22 & - & 11.22 & 59.0 \\
+DoM-Gated & DoM\_q0.9\_a4.0 & 8.64 & 10.80 & DoM\_q0.8\_a8.0 & 9.30 & 59.2 \\
+SSL-style & SSL\_g0.2 & 12.50 & 13.54 & SSL\_g0.2 & 13.54 & 54.5 \\
+SAVE-style & SAVE\_a10.0 & 11.24 & 12.27 & SAVE\_a5.0 & 10.47 & 58.9 \\
+\bottomrule
+\end{tabular}
+\end{table}

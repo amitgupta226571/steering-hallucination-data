@@ -1,0 +1,49 @@
+Ours,vs,Metric,Δ (pts),95% CI,p (Holm),Verdict
+MAS-Fixed,Base,CHAIR_i,+0.62,"[-0.42, +1.67]",0.963,n.s.
+MAS-Fixed,Base,CHAIR_s,+1.00,"[-1.40, +3.40]",1.000,n.s.
+MAS-Fixed,Base,Recall,+0.57,"[-0.36, +1.51]",0.976,n.s.
+MAS-Fixed,DoM-Gated,CHAIR_i,+0.73,"[-0.79, +2.23]",0.963,n.s.
+MAS-Fixed,DoM-Gated,CHAIR_s,+2.80,"[-0.80, +6.40]",0.719,n.s.
+MAS-Fixed,DoM-Gated,Recall,+0.67,"[-0.72, +2.07]",0.976,n.s.
+MAS-Fixed,DoM-MAS,CHAIR_i,+2.95,"[+1.13, +4.81]",0.013,ours worse
+MAS-Fixed,DoM-MAS,CHAIR_s,+7.40,"[+3.20, +11.60]",0.010,ours worse
+MAS-Fixed,DoM-MAS,Recall,+3.76,"[+2.19, +5.35]",<0.001,ours better
+MAS-Fixed,MAS-Entropy,CHAIR_i,+0.11,"[-0.21, +0.44]",0.963,n.s.
+MAS-Fixed,MAS-Entropy,CHAIR_s,+0.20,"[-0.60, +1.00]",1.000,n.s.
+MAS-Fixed,MAS-Entropy,Recall,-0.31,"[-0.66, +0.00]",0.257,n.s.
+MAS-Fixed,Random-MAS,CHAIR_i,+0.87,"[-0.21, +1.99]",0.580,n.s.
+MAS-Fixed,Random-MAS,CHAIR_s,+1.80,"[-0.80, +4.40]",0.767,n.s.
+MAS-Fixed,Random-MAS,Recall,+0.57,"[-0.35, +1.52]",0.976,n.s.
+MAS-Fixed,SAE-Subtract,CHAIR_i,-2.31,"[-4.55, -0.13]",0.259,n.s.
+MAS-Fixed,SAE-Subtract,CHAIR_s,-1.40,"[-6.00, +3.20]",1.000,n.s.
+MAS-Fixed,SAE-Subtract,Recall,+4.28,"[+2.13, +6.35]",0.001,ours better
+MAS-Fixed,SAVE-style,CHAIR_i,+1.25,"[-0.20, +2.70]",0.560,n.s.
+MAS-Fixed,SAVE-style,CHAIR_s,+3.00,"[-0.40, +6.40]",0.665,n.s.
+MAS-Fixed,SAVE-style,Recall,-0.41,"[-1.69, +0.91]",0.976,n.s.
+MAS-Fixed,SSL-style,CHAIR_i,+1.02,"[-0.88, +2.89]",0.963,n.s.
+MAS-Fixed,SSL-style,CHAIR_s,+4.40,"[+0.20, +8.60]",0.344,n.s.
+MAS-Fixed,SSL-style,Recall,+4.23,"[+2.53, +5.91]",<0.001,ours better
+DoM-Gated,Base,CHAIR_i,-0.11,"[-1.56, +1.37]",1.000,n.s.
+DoM-Gated,Base,CHAIR_s,-1.80,"[-5.20, +1.60]",1.000,n.s.
+DoM-Gated,Base,Recall,-0.10,"[-1.40, +1.19]",1.000,n.s.
+DoM-Gated,DoM-MAS,CHAIR_i,+2.21,"[+0.46, +4.01]",0.080,n.s.
+DoM-Gated,DoM-MAS,CHAIR_s,+4.60,"[+0.80, +8.40]",0.200,n.s.
+DoM-Gated,DoM-MAS,Recall,+3.09,"[+1.60, +4.62]",<0.001,ours better
+DoM-Gated,MAS-Entropy,CHAIR_i,-0.63,"[-2.10, +0.87]",1.000,n.s.
+DoM-Gated,MAS-Entropy,CHAIR_s,-2.60,"[-6.20, +1.00]",0.880,n.s.
+DoM-Gated,MAS-Entropy,Recall,-0.98,"[-2.35, +0.41]",0.721,n.s.
+DoM-Gated,MAS-Fixed,CHAIR_i,-0.73,"[-2.22, +0.78]",1.000,n.s.
+DoM-Gated,MAS-Fixed,CHAIR_s,-2.80,"[-6.40, +0.80]",0.880,n.s.
+DoM-Gated,MAS-Fixed,Recall,-0.67,"[-2.08, +0.72]",1.000,n.s.
+DoM-Gated,Random-MAS,CHAIR_i,+0.14,"[-1.28, +1.55]",1.000,n.s.
+DoM-Gated,Random-MAS,CHAIR_s,-1.00,"[-4.40, +2.40]",1.000,n.s.
+DoM-Gated,Random-MAS,Recall,-0.10,"[-1.37, +1.18]",1.000,n.s.
+DoM-Gated,SAE-Subtract,CHAIR_i,-3.05,"[-5.31, -0.81]",0.053,n.s.
+DoM-Gated,SAE-Subtract,CHAIR_s,-4.20,"[-8.80, +0.60]",0.662,n.s.
+DoM-Gated,SAE-Subtract,Recall,+3.61,"[+1.54, +5.60]",0.004,ours better
+DoM-Gated,SAVE-style,CHAIR_i,+0.52,"[-1.14, +2.15]",1.000,n.s.
+DoM-Gated,SAVE-style,CHAIR_s,+0.20,"[-3.60, +4.00]",1.000,n.s.
+DoM-Gated,SAVE-style,Recall,-1.08,"[-2.53, +0.36]",0.721,n.s.
+DoM-Gated,SSL-style,CHAIR_i,+0.28,"[-1.63, +2.14]",1.000,n.s.
+DoM-Gated,SSL-style,CHAIR_s,+1.60,"[-2.60, +5.60]",1.000,n.s.
+DoM-Gated,SSL-style,Recall,+3.56,"[+1.87, +5.26]",<0.001,ours better

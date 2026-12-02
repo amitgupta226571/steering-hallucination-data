@@ -1,0 +1,10 @@
+Method,Steering,CHAIR_i ↓,CHAIR_s ↓,Recall ↑,Objects/cap,Words/cap,Yes/No changed
+Base model,–,12.09,27.0,52.06,2.51,97.0,–
+"Gated, random direction",gated,11.84,26.2,52.06,2.50,97.0,"0/3,000"
+SAVE-style†,always on,11.46,25.0,53.04,2.55,97.4,"155/10,361"
+SSL-style†,always on,11.70,23.6,48.40,2.34,95.6,"14/10,361"
+SAE subtraction,ungated,15.03,29.4,48.35,2.38,99.9,"118/3,000"
+MAS-Entropy (SAE),gated,12.61,27.8,52.94,2.57,97.0,"0/3,000"
+MAS-Fixed (SAE),gated,12.71,28.0,52.63,2.56,97.0,"3/10,361"
+"Gated DoM, q0.5, α4",gated,9.77,20.6,48.87,2.31,97.0,"46/3,000"
+"DoM-Gated, calibrated (q0.8, α8)",gated,11.98,25.2,51.96,2.50,96.6,"0/24,577"

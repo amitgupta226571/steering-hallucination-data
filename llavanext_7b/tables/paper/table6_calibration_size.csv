@@ -1,0 +1,5 @@
+Method,Chosen on 40,CHAIR_i (40),Same setting on 200,Chosen on 200,CHAIR_i (200),Recall (200)
+Base,-,9.76,11.22,-,11.22,59.0
+DoM-Gated,DoM_q0.9_a4.0,8.64,10.80,DoM_q0.8_a8.0,9.30,59.2
+SSL-style,SSL_g0.2,12.50,13.54,SSL_g0.2,13.54,54.5
+SAVE-style,SAVE_a10.0,11.24,12.27,SAVE_a5.0,10.47,58.9
