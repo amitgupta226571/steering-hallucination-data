@@ -1,0 +1,16 @@
+image_id,base_caption,dom_caption,base_hallucinated,dom_hallucinated,ground_truth_objects
+7320,"The image features a wooden table with a Nintendo Wii game controller placed on it. The controller is positioned towards the center of the table. In the background, there is a TV displaying a video game, likely a Wii game.
+
+There are several people in the scene, with one person standing close to the left side of the table, another person on the right side, and a third person in the background. A handbag can be seen on the left side of the table, and a cell phone is located near the top left corner of the image.","The image features a wooden table with a Nintendo Wii game controller placed on it. The controller is positioned towards the center of the table. In the background, there is a television screen displaying a video game.
+
+There are several people in the scene, with one person standing close to the left side of the table, another person on the right side, and a third person in the background. Additionally, there is a person standing near the top left corner of the image.","['handbag', 'cell phone']",[],"['dining table', 'person', 'remote', 'tv']"
+8749,"The image features a large pizza sitting on a metal tray, placed on a wooden dining table. The pizza is topped with tomatoes, onions, and spinach, making it a delicious and healthy meal. 
+
+In addition to the pizza, there are several cups and a bottle on the table. One cup is located near the top left corner, another cup is in the middle left area, and the third cup is situated in the middle right area. The bottle is positioned at the top right corner of the table.","The image features a large pizza sitting on a metal tray, placed on a wooden dining table. The pizza is topped with tomatoes, onions, and spinach, making it a delicious and healthy meal. 
+
+In addition to the pizza, there are several cups and glasses on the table. One cup is located near the top left corner, another cup is in the top right corner, and the third cup is situated in the middle of the table. There are also two glasses, one on the left side of the table and the other on the right side.","['bottle', 'bottle']",[],"['cup', 'dining table', 'pizza']"
+1171,"The image features a large, old-fashioned train engine with a number 71 on its front. The train is parked on a track, and it appears to be a tourist attraction, as it is lit up with lights. The train is positioned in front of a mountain, creating a picturesque scene.
+
+In the background, there are two cars visible, one on the left side and the other on the right side of the train. Additionally, there are two people in the scene, one standing closer to the left side of the train and the other person standing further to the right.","The image features a large, old-fashioned train engine with a number 71 on its front. The train is parked on a track, and it appears to be a tourist attraction, as it is lit up with lights. The train is positioned in front of a mountain, creating a picturesque scene.
+
+In the background, there are two people standing near the train, possibly admiring the sight or waiting for a train ride. Additionally, there are two cars visible in the scene, one on the left side and the other on the right side of the image.","['people', 'person']",['people'],"['bed', 'car', 'train', 'truck']"

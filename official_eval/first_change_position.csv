@@ -1,0 +1,4 @@
+model,median_identical_leading_words,pct_captions_first_change_after_word_24,fully_identical_captions,n
+LLaVA-1.5-7B,45.0,90.0,76,500
+LLaVA-1.5-13B,34.0,72.0,25,500
+LLaVA-NeXT-7B,33.0,75.2,30,500

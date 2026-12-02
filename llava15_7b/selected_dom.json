@@ -1,0 +1,24 @@
+{
+  "quantile": 0.7,
+  "alpha": 1.0,
+  "thresholds": {
+    "17": 0.0011278538731858134,
+    "18": 0.004662466235458851,
+    "19": -0.0047849444672465324,
+    "20": -0.0002757271286100149
+  },
+  "selection_rule": "min CHAIR_i s.t. F1 >= base-1pt and recall >= 0.9*base (gate_cal images)",
+  "meets_constraints": true,
+  "reduces_calibration_chair": true,
+  "calibration": {
+    "CHAIR_i": 20.161290322580644,
+    "Recall": 75.80645161290323,
+    "F1": 93.75
+  },
+  "base_calibration": {
+    "F1": 93.75,
+    "CHAIR_i": 31.16883116883117,
+    "CHAIR_s": 67.5,
+    "Recall": 81.45161290322581
+  }
+}

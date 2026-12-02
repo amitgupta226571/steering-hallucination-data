@@ -1,0 +1,297 @@
+Model,Ours,Competitor,Suite,Split,Metric,Diff_pp,CI_low,CI_high,p_raw,Clusters,Higher_is_better,p_holm,Verdict
+llava15,MAS-Fixed,Base,AMBER,discriminative-attribute-action,F1,0.0,0.0,0.0,1.0,377,True,1.0,n.s.
+llava15,MAS-Fixed,Base,AMBER,discriminative-attribute-action,Accuracy,0.0,0.0,0.0,1.0,377,True,1.0,n.s.
+llava15,MAS-Fixed,Base,AMBER,discriminative-attribute-number,F1,0.0,0.0,0.0,1.0,773,True,1.0,n.s.
+llava15,MAS-Fixed,Base,AMBER,discriminative-attribute-number,Accuracy,0.0,0.0,0.0,1.0,773,True,1.0,n.s.
+llava15,MAS-Fixed,Base,AMBER,discriminative-attribute-state,F1,0.0,0.0,0.0,1.0,979,True,1.0,n.s.
+llava15,MAS-Fixed,Base,AMBER,discriminative-attribute-state,Accuracy,0.0,0.0,0.0,1.0,979,True,1.0,n.s.
+llava15,MAS-Fixed,Base,AMBER,discriminative-hallucination,F1,0.0,0.0,0.0,1.0,1004,True,1.0,n.s.
+llava15,MAS-Fixed,Base,AMBER,discriminative-hallucination,Accuracy,0.0,0.0,0.0,1.0,1004,True,1.0,n.s.
+llava15,MAS-Fixed,Base,AMBER,discriminative-relation,F1,0.0,0.0,0.0,1.0,975,True,1.0,n.s.
+llava15,MAS-Fixed,Base,AMBER,discriminative-relation,Accuracy,0.0,0.0,0.0,1.0,975,True,1.0,n.s.
+llava15,MAS-Fixed,Base,AMBER,relation,F1,0.0,0.0,0.0,1.0,684,True,1.0,n.s.
+llava15,MAS-Fixed,Base,AMBER,relation,Accuracy,0.0,0.0,0.0,1.0,684,True,1.0,n.s.
+llava15,MAS-Fixed,Base,HallusionBench,VD,F1,0.0,0.0,0.0,1.0,110,True,1.0,n.s.
+llava15,MAS-Fixed,Base,HallusionBench,VD,Accuracy,0.0,0.0,0.0,1.0,110,True,1.0,n.s.
+llava15,MAS-Fixed,Base,HallusionBench,VS,F1,0.0,0.0,0.0,1.0,57,True,1.0,n.s.
+llava15,MAS-Fixed,Base,HallusionBench,VS,Accuracy,0.0,0.0,0.0,1.0,57,True,1.0,n.s.
+llava15,MAS-Fixed,Base,MME,color,F1,0.0,0.0,0.0,1.0,29,True,1.0,n.s.
+llava15,MAS-Fixed,Base,MME,color,Accuracy,0.0,0.0,0.0,1.0,29,True,1.0,n.s.
+llava15,MAS-Fixed,Base,MME,count,F1,0.0,0.0,0.0,1.0,30,True,1.0,n.s.
+llava15,MAS-Fixed,Base,MME,count,Accuracy,0.0,0.0,0.0,1.0,30,True,1.0,n.s.
+llava15,MAS-Fixed,Base,MME,existence,F1,0.0,0.0,0.0,1.0,27,True,1.0,n.s.
+llava15,MAS-Fixed,Base,MME,existence,Accuracy,0.0,0.0,0.0,1.0,27,True,1.0,n.s.
+llava15,MAS-Fixed,Base,MME,position,F1,0.0,0.0,0.0,1.0,30,True,1.0,n.s.
+llava15,MAS-Fixed,Base,MME,position,Accuracy,0.0,0.0,0.0,1.0,30,True,1.0,n.s.
+llava15,MAS-Fixed,Base,POPE,adversarial,F1,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,MAS-Fixed,Base,POPE,adversarial,Accuracy,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,MAS-Fixed,Base,POPE,popular,F1,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,MAS-Fixed,Base,POPE,popular,Accuracy,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,MAS-Fixed,Base,POPE,random,F1,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,MAS-Fixed,Base,POPE,random,Accuracy,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,MAS-Fixed,Base,CHAIR,captioning,CHAIR_i,-4.644886503728731,-6.282843233345121,-3.0108202493631917,0.0,500,False,0.0,OURS BETTER
+llava15,MAS-Fixed,Base,CHAIR,captioning,CHAIR_s,-8.799999999999997,-12.600000000000001,-5.199999999999996,0.0,500,False,0.0,OURS BETTER
+llava15,MAS-Fixed,Base,CHAIR,captioning,Recall,-5.051546391752581,-6.50026001040041,-3.634396876580527,0.0,500,True,0.0,OURS WORSE
+llava15,MAS-Fixed,DoM-Gated,AMBER,discriminative-attribute-action,F1,0.0,0.0,0.0,1.0,377,True,1.0,n.s.
+llava15,MAS-Fixed,DoM-Gated,AMBER,discriminative-attribute-action,Accuracy,0.0,0.0,0.0,1.0,377,True,1.0,n.s.
+llava15,MAS-Fixed,DoM-Gated,AMBER,discriminative-attribute-number,F1,0.0,0.0,0.0,1.0,773,True,1.0,n.s.
+llava15,MAS-Fixed,DoM-Gated,AMBER,discriminative-attribute-number,Accuracy,0.0,0.0,0.0,1.0,773,True,1.0,n.s.
+llava15,MAS-Fixed,DoM-Gated,AMBER,discriminative-attribute-state,F1,0.0,0.0,0.0,1.0,979,True,1.0,n.s.
+llava15,MAS-Fixed,DoM-Gated,AMBER,discriminative-attribute-state,Accuracy,0.0,0.0,0.0,1.0,979,True,1.0,n.s.
+llava15,MAS-Fixed,DoM-Gated,AMBER,discriminative-hallucination,F1,0.0,0.0,0.0,1.0,1004,True,1.0,n.s.
+llava15,MAS-Fixed,DoM-Gated,AMBER,discriminative-hallucination,Accuracy,0.0,0.0,0.0,1.0,1004,True,1.0,n.s.
+llava15,MAS-Fixed,DoM-Gated,AMBER,discriminative-relation,F1,0.0,0.0,0.0,1.0,975,True,1.0,n.s.
+llava15,MAS-Fixed,DoM-Gated,AMBER,discriminative-relation,Accuracy,0.0,0.0,0.0,1.0,975,True,1.0,n.s.
+llava15,MAS-Fixed,DoM-Gated,AMBER,relation,F1,0.0,0.0,0.0,1.0,684,True,1.0,n.s.
+llava15,MAS-Fixed,DoM-Gated,AMBER,relation,Accuracy,0.0,0.0,0.0,1.0,684,True,1.0,n.s.
+llava15,MAS-Fixed,DoM-Gated,HallusionBench,VD,F1,0.0,0.0,0.0,1.0,110,True,1.0,n.s.
+llava15,MAS-Fixed,DoM-Gated,HallusionBench,VD,Accuracy,0.0,0.0,0.0,1.0,110,True,1.0,n.s.
+llava15,MAS-Fixed,DoM-Gated,HallusionBench,VS,F1,0.0,0.0,0.0,1.0,57,True,1.0,n.s.
+llava15,MAS-Fixed,DoM-Gated,HallusionBench,VS,Accuracy,0.0,0.0,0.0,1.0,57,True,1.0,n.s.
+llava15,MAS-Fixed,DoM-Gated,MME,color,F1,0.0,0.0,0.0,1.0,29,True,1.0,n.s.
+llava15,MAS-Fixed,DoM-Gated,MME,color,Accuracy,0.0,0.0,0.0,1.0,29,True,1.0,n.s.
+llava15,MAS-Fixed,DoM-Gated,MME,count,F1,0.0,0.0,0.0,1.0,30,True,1.0,n.s.
+llava15,MAS-Fixed,DoM-Gated,MME,count,Accuracy,0.0,0.0,0.0,1.0,30,True,1.0,n.s.
+llava15,MAS-Fixed,DoM-Gated,MME,existence,F1,0.0,0.0,0.0,1.0,27,True,1.0,n.s.
+llava15,MAS-Fixed,DoM-Gated,MME,existence,Accuracy,0.0,0.0,0.0,1.0,27,True,1.0,n.s.
+llava15,MAS-Fixed,DoM-Gated,MME,position,F1,0.0,0.0,0.0,1.0,30,True,1.0,n.s.
+llava15,MAS-Fixed,DoM-Gated,MME,position,Accuracy,0.0,0.0,0.0,1.0,30,True,1.0,n.s.
+llava15,MAS-Fixed,DoM-Gated,POPE,adversarial,F1,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,MAS-Fixed,DoM-Gated,POPE,adversarial,Accuracy,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,MAS-Fixed,DoM-Gated,POPE,popular,F1,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,MAS-Fixed,DoM-Gated,POPE,popular,Accuracy,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,MAS-Fixed,DoM-Gated,POPE,random,F1,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,MAS-Fixed,DoM-Gated,POPE,random,Accuracy,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,MAS-Fixed,DoM-Gated,CHAIR,captioning,CHAIR_i,5.114164244092699,3.5756844621799715,6.7107093968122165,0.0,500,False,0.0,OURS WORSE
+llava15,MAS-Fixed,DoM-Gated,CHAIR,captioning,CHAIR_s,11.399999999999999,7.599999999999994,15.200000000000003,0.0,500,False,0.0,OURS WORSE
+llava15,MAS-Fixed,DoM-Gated,CHAIR,captioning,Recall,0.7731958762886677,-0.6595972047149296,2.1601685985247627,0.2992,500,True,0.612,n.s.
+llava15,MAS-Fixed,DoM-MAS,POPE,adversarial,F1,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,MAS-Fixed,DoM-MAS,POPE,adversarial,Accuracy,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,MAS-Fixed,DoM-MAS,CHAIR,captioning,CHAIR_i,5.469669054436075,3.8561037534748355,7.105815081803734,0.0,500,False,0.0,OURS WORSE
+llava15,MAS-Fixed,DoM-MAS,CHAIR,captioning,CHAIR_s,14.0,10.0,18.0,0.0,500,False,0.0,OURS WORSE
+llava15,MAS-Fixed,DoM-MAS,CHAIR,captioning,Recall,4.4845360824742215,3.068067587292141,5.940594059405939,0.0,500,True,0.0,OURS BETTER
+llava15,MAS-Fixed,MAS-Entropy,POPE,adversarial,F1,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,MAS-Fixed,MAS-Entropy,POPE,adversarial,Accuracy,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,MAS-Fixed,MAS-Entropy,CHAIR,captioning,CHAIR_i,-0.17319826027757657,-0.9302325779011197,0.6060744218144846,0.6494,500,False,0.7664,n.s.
+llava15,MAS-Fixed,MAS-Entropy,CHAIR,captioning,CHAIR_s,-0.6000000000000014,-2.799999999999997,1.6000000000000014,0.6474,500,False,1.0,n.s.
+llava15,MAS-Fixed,MAS-Entropy,CHAIR,captioning,Recall,-0.4639175257731978,-1.1334363730036046,0.2098635886673609,0.204,500,True,0.612,n.s.
+llava15,MAS-Fixed,Random-MAS,POPE,adversarial,F1,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,MAS-Fixed,Random-MAS,POPE,adversarial,Accuracy,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,MAS-Fixed,Random-MAS,CHAIR,captioning,CHAIR_i,-4.657294426343199,-6.279964603723222,-3.03703088876362,0.0,500,False,0.0,OURS BETTER
+llava15,MAS-Fixed,Random-MAS,CHAIR,captioning,CHAIR_s,-9.0,-12.800000000000004,-5.200000000000003,0.0,500,False,0.0,OURS BETTER
+llava15,MAS-Fixed,Random-MAS,CHAIR,captioning,Recall,-5.0,-6.44840236240327,-3.578690421250673,0.0,500,True,0.0,OURS WORSE
+llava15,MAS-Fixed,SAE-Subtract,POPE,adversarial,F1,-0.17693485271372822,-0.3335740283720245,-0.0239774972720394,0.021,500,True,1.0,n.s.
+llava15,MAS-Fixed,SAE-Subtract,POPE,adversarial,Accuracy,-0.2666666666666657,-0.46666666666666856,-0.06666666666666288,0.0082,500,True,0.42640000000000006,n.s.
+llava15,MAS-Fixed,SAE-Subtract,CHAIR,captioning,CHAIR_i,-2.008521455943022,-3.7520701443075417,-0.25697704081519934,0.0258,500,False,0.0774,n.s.
+llava15,MAS-Fixed,SAE-Subtract,CHAIR,captioning,CHAIR_s,-1.7999999999999972,-6.0,2.4000000000000057,0.4398,500,False,1.0,n.s.
+llava15,MAS-Fixed,SAE-Subtract,CHAIR,captioning,Recall,-2.4742268041237168,-3.9875751779967117,-0.9443229193272467,0.001,500,True,0.004,OURS WORSE
+llava15,MAS-Fixed,SAVE-style,HallusionBench,VD,F1,0.3394476069997907,-0.8517263976821168,1.5152053907784673,0.5582,110,True,1.0,n.s.
+llava15,MAS-Fixed,SAVE-style,HallusionBench,VD,Accuracy,1.353637901861255,0.0,2.8381820872021923,0.069,110,True,1.0,n.s.
+llava15,MAS-Fixed,SAVE-style,HallusionBench,VS,F1,1.145774248440155,-0.17666691154411232,2.737490354627925,0.1046,57,True,1.0,n.s.
+llava15,MAS-Fixed,SAVE-style,HallusionBench,VS,Accuracy,0.9293680297397771,-0.17762779466887668,2.1488573692807793,0.1374,57,True,1.0,n.s.
+llava15,MAS-Fixed,SAVE-style,MME,color,F1,1.7186793306196364,0.0,5.379098360655732,0.7256,29,True,1.0,n.s.
+llava15,MAS-Fixed,SAVE-style,MME,color,Accuracy,1.7241379310344769,0.0,5.172413793103459,0.7334,29,True,1.0,n.s.
+llava15,MAS-Fixed,SAVE-style,MME,count,F1,0.0,0.0,0.0,1.0,30,True,1.0,n.s.
+llava15,MAS-Fixed,SAVE-style,MME,count,Accuracy,0.0,0.0,0.0,1.0,30,True,1.0,n.s.
+llava15,MAS-Fixed,SAVE-style,MME,existence,F1,0.0,0.0,0.0,1.0,27,True,1.0,n.s.
+llava15,MAS-Fixed,SAVE-style,MME,existence,Accuracy,0.0,0.0,0.0,1.0,27,True,1.0,n.s.
+llava15,MAS-Fixed,SAVE-style,MME,position,F1,0.0,0.0,0.0,1.0,30,True,1.0,n.s.
+llava15,MAS-Fixed,SAVE-style,MME,position,Accuracy,0.0,0.0,0.0,1.0,30,True,1.0,n.s.
+llava15,MAS-Fixed,SAVE-style,POPE,adversarial,F1,-0.1408711359108139,-0.35329807398041774,0.07239808372929274,0.1924,500,True,1.0,n.s.
+llava15,MAS-Fixed,SAVE-style,POPE,adversarial,Accuracy,-0.2666666666666657,-0.5333333333333314,-0.03333333333333144,0.0496,500,True,1.0,n.s.
+llava15,MAS-Fixed,SAVE-style,POPE,popular,F1,-0.06838583943418541,-0.27808836546797727,0.13702818992093913,0.5058,500,True,1.0,n.s.
+llava15,MAS-Fixed,SAVE-style,POPE,popular,Accuracy,-0.13333333333333997,-0.36666666666667425,0.09999999999999432,0.3104,500,True,1.0,n.s.
+llava15,MAS-Fixed,SAVE-style,POPE,random,F1,-0.0577314648460856,-0.26775644338526733,0.15397419347307628,0.5944,500,True,1.0,n.s.
+llava15,MAS-Fixed,SAVE-style,POPE,random,Accuracy,-0.09999999999999432,-0.3333333333333286,0.10000000000000853,0.4412,500,True,1.0,n.s.
+llava15,MAS-Fixed,SAVE-style,CHAIR,captioning,CHAIR_i,-4.308169614222866,-5.913601007998475,-2.7072240356255626,0.0,500,False,0.0,OURS BETTER
+llava15,MAS-Fixed,SAVE-style,CHAIR,captioning,CHAIR_s,-10.199999999999996,-14.199999999999996,-6.399999999999999,0.0,500,False,0.0,OURS BETTER
+llava15,MAS-Fixed,SAVE-style,CHAIR,captioning,Recall,-5.360824742268036,-6.945169712793728,-3.800104112441445,0.0,500,True,0.0,OURS WORSE
+llava15,MAS-Fixed,SSL-style,HallusionBench,VD,F1,-0.24256575931079283,-0.7760165857705406,0.0,0.7388,110,True,1.0,n.s.
+llava15,MAS-Fixed,SSL-style,HallusionBench,VD,Accuracy,-0.16920473773265599,-0.5347593582887671,0.0,0.7308,110,True,1.0,n.s.
+llava15,MAS-Fixed,SSL-style,HallusionBench,VS,F1,-0.2359835286664591,-0.7707448038468556,0.0,0.7216,57,True,1.0,n.s.
+llava15,MAS-Fixed,SSL-style,HallusionBench,VS,Accuracy,-0.185873605947954,-0.6012024048096194,0.0,0.736,57,True,1.0,n.s.
+llava15,MAS-Fixed,SSL-style,MME,color,F1,0.0,0.0,0.0,1.0,29,True,1.0,n.s.
+llava15,MAS-Fixed,SSL-style,MME,color,Accuracy,0.0,0.0,0.0,1.0,29,True,1.0,n.s.
+llava15,MAS-Fixed,SSL-style,MME,count,F1,0.0,0.0,0.0,1.0,30,True,1.0,n.s.
+llava15,MAS-Fixed,SSL-style,MME,count,Accuracy,0.0,0.0,0.0,1.0,30,True,1.0,n.s.
+llava15,MAS-Fixed,SSL-style,MME,existence,F1,0.0,0.0,0.0,1.0,27,True,1.0,n.s.
+llava15,MAS-Fixed,SSL-style,MME,existence,Accuracy,0.0,0.0,0.0,1.0,27,True,1.0,n.s.
+llava15,MAS-Fixed,SSL-style,MME,position,F1,0.0,0.0,0.0,1.0,30,True,1.0,n.s.
+llava15,MAS-Fixed,SSL-style,MME,position,Accuracy,0.0,0.0,0.0,1.0,30,True,1.0,n.s.
+llava15,MAS-Fixed,SSL-style,POPE,adversarial,F1,-0.011501201314501941,-0.09624716749246325,0.08385536200284349,0.8484,500,True,1.0,n.s.
+llava15,MAS-Fixed,SSL-style,POPE,adversarial,Accuracy,-0.03333333333333144,-0.1666666666666572,0.06666666666667709,0.7876,500,True,1.0,n.s.
+llava15,MAS-Fixed,SSL-style,POPE,popular,F1,0.009642260241037093,-0.10588369277149852,0.1339136203627859,0.9342,500,True,1.0,n.s.
+llava15,MAS-Fixed,SSL-style,POPE,popular,Accuracy,0.0,-0.13333333333333997,0.13333333333333997,1.0,500,True,1.0,n.s.
+llava15,MAS-Fixed,SSL-style,POPE,random,F1,0.007512573790407373,-0.08696550880506955,0.10984296917006091,0.9582,500,True,1.0,n.s.
+llava15,MAS-Fixed,SSL-style,POPE,random,Accuracy,0.0,-0.09999999999999432,0.09999999999999432,1.0,500,True,1.0,n.s.
+llava15,MAS-Fixed,SSL-style,CHAIR,captioning,CHAIR_i,-0.9089761191978276,-2.895878047957059,1.1038740850342663,0.3832,500,False,0.7664,n.s.
+llava15,MAS-Fixed,SSL-style,CHAIR,captioning,CHAIR_s,0.3999999999999986,-4.0,4.799999999999997,0.9038,500,False,1.0,n.s.
+llava15,MAS-Fixed,SSL-style,CHAIR,captioning,Recall,0.4639175257731978,-1.3975336211083569,2.4165146257013825,0.6428,500,True,0.6428,n.s.
+llava15,DoM-Gated,Base,AMBER,discriminative-attribute-action,F1,0.0,0.0,0.0,1.0,377,True,1.0,n.s.
+llava15,DoM-Gated,Base,AMBER,discriminative-attribute-action,Accuracy,0.0,0.0,0.0,1.0,377,True,1.0,n.s.
+llava15,DoM-Gated,Base,AMBER,discriminative-attribute-number,F1,0.0,0.0,0.0,1.0,773,True,1.0,n.s.
+llava15,DoM-Gated,Base,AMBER,discriminative-attribute-number,Accuracy,0.0,0.0,0.0,1.0,773,True,1.0,n.s.
+llava15,DoM-Gated,Base,AMBER,discriminative-attribute-state,F1,0.0,0.0,0.0,1.0,979,True,1.0,n.s.
+llava15,DoM-Gated,Base,AMBER,discriminative-attribute-state,Accuracy,0.0,0.0,0.0,1.0,979,True,1.0,n.s.
+llava15,DoM-Gated,Base,AMBER,discriminative-hallucination,F1,0.0,0.0,0.0,1.0,1004,True,1.0,n.s.
+llava15,DoM-Gated,Base,AMBER,discriminative-hallucination,Accuracy,0.0,0.0,0.0,1.0,1004,True,1.0,n.s.
+llava15,DoM-Gated,Base,AMBER,discriminative-relation,F1,0.0,0.0,0.0,1.0,975,True,1.0,n.s.
+llava15,DoM-Gated,Base,AMBER,discriminative-relation,Accuracy,0.0,0.0,0.0,1.0,975,True,1.0,n.s.
+llava15,DoM-Gated,Base,AMBER,relation,F1,0.0,0.0,0.0,1.0,684,True,1.0,n.s.
+llava15,DoM-Gated,Base,AMBER,relation,Accuracy,0.0,0.0,0.0,1.0,684,True,1.0,n.s.
+llava15,DoM-Gated,Base,HallusionBench,VD,F1,0.0,0.0,0.0,1.0,110,True,1.0,n.s.
+llava15,DoM-Gated,Base,HallusionBench,VD,Accuracy,0.0,0.0,0.0,1.0,110,True,1.0,n.s.
+llava15,DoM-Gated,Base,HallusionBench,VS,F1,0.0,0.0,0.0,1.0,57,True,1.0,n.s.
+llava15,DoM-Gated,Base,HallusionBench,VS,Accuracy,0.0,0.0,0.0,1.0,57,True,1.0,n.s.
+llava15,DoM-Gated,Base,MME,color,F1,0.0,0.0,0.0,1.0,29,True,1.0,n.s.
+llava15,DoM-Gated,Base,MME,color,Accuracy,0.0,0.0,0.0,1.0,29,True,1.0,n.s.
+llava15,DoM-Gated,Base,MME,count,F1,0.0,0.0,0.0,1.0,30,True,1.0,n.s.
+llava15,DoM-Gated,Base,MME,count,Accuracy,0.0,0.0,0.0,1.0,30,True,1.0,n.s.
+llava15,DoM-Gated,Base,MME,existence,F1,0.0,0.0,0.0,1.0,27,True,1.0,n.s.
+llava15,DoM-Gated,Base,MME,existence,Accuracy,0.0,0.0,0.0,1.0,27,True,1.0,n.s.
+llava15,DoM-Gated,Base,MME,position,F1,0.0,0.0,0.0,1.0,30,True,1.0,n.s.
+llava15,DoM-Gated,Base,MME,position,Accuracy,0.0,0.0,0.0,1.0,30,True,1.0,n.s.
+llava15,DoM-Gated,Base,POPE,adversarial,F1,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,DoM-Gated,Base,POPE,adversarial,Accuracy,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,DoM-Gated,Base,POPE,popular,F1,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,DoM-Gated,Base,POPE,popular,Accuracy,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,DoM-Gated,Base,POPE,random,F1,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,DoM-Gated,Base,POPE,random,Accuracy,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,DoM-Gated,Base,CHAIR,captioning,CHAIR_i,-9.75905074782143,-11.461707887412569,-8.09113307712267,0.0,500,False,0.0,OURS BETTER
+llava15,DoM-Gated,Base,CHAIR,captioning,CHAIR_s,-20.199999999999996,-24.200000000000003,-16.199999999999996,0.0,500,False,0.0,OURS BETTER
+llava15,DoM-Gated,Base,CHAIR,captioning,Recall,-5.824742268041248,-7.275543850880204,-4.4102673963375345,0.0,500,True,0.0,OURS WORSE
+llava15,DoM-Gated,DoM-MAS,POPE,adversarial,F1,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,DoM-Gated,DoM-MAS,POPE,adversarial,Accuracy,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,DoM-Gated,DoM-MAS,CHAIR,captioning,CHAIR_i,0.3555048103433762,-0.8430973277814802,1.5730370680324883,0.565,500,False,0.565,n.s.
+llava15,DoM-Gated,DoM-MAS,CHAIR,captioning,CHAIR_s,2.6000000000000014,-0.19999999999999574,5.399999999999999,0.0712,500,False,0.0712,n.s.
+llava15,DoM-Gated,DoM-MAS,CHAIR,captioning,Recall,3.711340206185554,2.5141027059808936,4.935746974931645,0.0,500,True,0.0,OURS BETTER
+llava15,DoM-Gated,MAS-Entropy,POPE,adversarial,F1,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,DoM-Gated,MAS-Entropy,POPE,adversarial,Accuracy,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,DoM-Gated,MAS-Entropy,CHAIR,captioning,CHAIR_i,-5.287362504370275,-6.82277283608121,-3.761145412965993,0.0,500,False,0.0,OURS BETTER
+llava15,DoM-Gated,MAS-Entropy,CHAIR,captioning,CHAIR_s,-12.0,-15.799999999999997,-8.199999999999996,0.0,500,False,0.0,OURS BETTER
+llava15,DoM-Gated,MAS-Entropy,CHAIR,captioning,Recall,-1.2371134020618655,-2.6385873315397035,0.10627275193885377,0.0866,500,True,0.2598,n.s.
+llava15,DoM-Gated,MAS-Fixed,AMBER,discriminative-attribute-action,F1,0.0,0.0,0.0,1.0,377,True,1.0,n.s.
+llava15,DoM-Gated,MAS-Fixed,AMBER,discriminative-attribute-action,Accuracy,0.0,0.0,0.0,1.0,377,True,1.0,n.s.
+llava15,DoM-Gated,MAS-Fixed,AMBER,discriminative-attribute-number,F1,0.0,0.0,0.0,1.0,773,True,1.0,n.s.
+llava15,DoM-Gated,MAS-Fixed,AMBER,discriminative-attribute-number,Accuracy,0.0,0.0,0.0,1.0,773,True,1.0,n.s.
+llava15,DoM-Gated,MAS-Fixed,AMBER,discriminative-attribute-state,F1,0.0,0.0,0.0,1.0,979,True,1.0,n.s.
+llava15,DoM-Gated,MAS-Fixed,AMBER,discriminative-attribute-state,Accuracy,0.0,0.0,0.0,1.0,979,True,1.0,n.s.
+llava15,DoM-Gated,MAS-Fixed,AMBER,discriminative-hallucination,F1,0.0,0.0,0.0,1.0,1004,True,1.0,n.s.
+llava15,DoM-Gated,MAS-Fixed,AMBER,discriminative-hallucination,Accuracy,0.0,0.0,0.0,1.0,1004,True,1.0,n.s.
+llava15,DoM-Gated,MAS-Fixed,AMBER,discriminative-relation,F1,0.0,0.0,0.0,1.0,975,True,1.0,n.s.
+llava15,DoM-Gated,MAS-Fixed,AMBER,discriminative-relation,Accuracy,0.0,0.0,0.0,1.0,975,True,1.0,n.s.
+llava15,DoM-Gated,MAS-Fixed,AMBER,relation,F1,0.0,0.0,0.0,1.0,684,True,1.0,n.s.
+llava15,DoM-Gated,MAS-Fixed,AMBER,relation,Accuracy,0.0,0.0,0.0,1.0,684,True,1.0,n.s.
+llava15,DoM-Gated,MAS-Fixed,HallusionBench,VD,F1,0.0,0.0,0.0,1.0,110,True,1.0,n.s.
+llava15,DoM-Gated,MAS-Fixed,HallusionBench,VD,Accuracy,0.0,0.0,0.0,1.0,110,True,1.0,n.s.
+llava15,DoM-Gated,MAS-Fixed,HallusionBench,VS,F1,0.0,0.0,0.0,1.0,57,True,1.0,n.s.
+llava15,DoM-Gated,MAS-Fixed,HallusionBench,VS,Accuracy,0.0,0.0,0.0,1.0,57,True,1.0,n.s.
+llava15,DoM-Gated,MAS-Fixed,MME,color,F1,0.0,0.0,0.0,1.0,29,True,1.0,n.s.
+llava15,DoM-Gated,MAS-Fixed,MME,color,Accuracy,0.0,0.0,0.0,1.0,29,True,1.0,n.s.
+llava15,DoM-Gated,MAS-Fixed,MME,count,F1,0.0,0.0,0.0,1.0,30,True,1.0,n.s.
+llava15,DoM-Gated,MAS-Fixed,MME,count,Accuracy,0.0,0.0,0.0,1.0,30,True,1.0,n.s.
+llava15,DoM-Gated,MAS-Fixed,MME,existence,F1,0.0,0.0,0.0,1.0,27,True,1.0,n.s.
+llava15,DoM-Gated,MAS-Fixed,MME,existence,Accuracy,0.0,0.0,0.0,1.0,27,True,1.0,n.s.
+llava15,DoM-Gated,MAS-Fixed,MME,position,F1,0.0,0.0,0.0,1.0,30,True,1.0,n.s.
+llava15,DoM-Gated,MAS-Fixed,MME,position,Accuracy,0.0,0.0,0.0,1.0,30,True,1.0,n.s.
+llava15,DoM-Gated,MAS-Fixed,POPE,adversarial,F1,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,DoM-Gated,MAS-Fixed,POPE,adversarial,Accuracy,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,DoM-Gated,MAS-Fixed,POPE,popular,F1,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,DoM-Gated,MAS-Fixed,POPE,popular,Accuracy,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,DoM-Gated,MAS-Fixed,POPE,random,F1,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,DoM-Gated,MAS-Fixed,POPE,random,Accuracy,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,DoM-Gated,MAS-Fixed,CHAIR,captioning,CHAIR_i,-5.114164244092699,-6.667740174312548,-3.599980400027993,0.0,500,False,0.0,OURS BETTER
+llava15,DoM-Gated,MAS-Fixed,CHAIR,captioning,CHAIR_s,-11.399999999999999,-15.200000000000003,-7.600000000000001,0.0,500,False,0.0,OURS BETTER
+llava15,DoM-Gated,MAS-Fixed,CHAIR,captioning,Recall,-0.7731958762886677,-2.1761146713935053,0.6386460747423586,0.3034,500,True,0.6068,n.s.
+llava15,DoM-Gated,Random-MAS,POPE,adversarial,F1,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,DoM-Gated,Random-MAS,POPE,adversarial,Accuracy,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,DoM-Gated,Random-MAS,CHAIR,captioning,CHAIR_i,-9.771458670435898,-11.500721517460835,-8.04920185431134,0.0,500,False,0.0,OURS BETTER
+llava15,DoM-Gated,Random-MAS,CHAIR,captioning,CHAIR_s,-20.4,-24.400000000000006,-16.599999999999994,0.0,500,False,0.0,OURS BETTER
+llava15,DoM-Gated,Random-MAS,CHAIR,captioning,Recall,-5.773195876288668,-7.231433496187389,-4.345600529239837,0.0,500,True,0.0,OURS WORSE
+llava15,DoM-Gated,SAE-Subtract,POPE,adversarial,F1,-0.17693485271372822,-0.33514517756483714,-0.03364423016439739,0.0192,500,True,0.9984,n.s.
+llava15,DoM-Gated,SAE-Subtract,POPE,adversarial,Accuracy,-0.2666666666666657,-0.5,-0.06666666666666288,0.006,500,True,0.312,n.s.
+llava15,DoM-Gated,SAE-Subtract,CHAIR,captioning,CHAIR_i,-7.122685700035721,-8.951761611308317,-5.31326773242953,0.0,500,False,0.0,OURS BETTER
+llava15,DoM-Gated,SAE-Subtract,CHAIR,captioning,CHAIR_s,-13.199999999999996,-17.799999999999997,-8.799999999999997,0.0,500,False,0.0,OURS BETTER
+llava15,DoM-Gated,SAE-Subtract,CHAIR,captioning,Recall,-3.2474226804123845,-4.956117707795556,-1.596271942959305,0.0,500,True,0.0,OURS WORSE
+llava15,DoM-Gated,SAVE-style,HallusionBench,VD,F1,0.3394476069997907,-0.857704625483103,1.5121098436972384,0.554,110,True,1.0,n.s.
+llava15,DoM-Gated,SAVE-style,HallusionBench,VD,Accuracy,1.353637901861255,0.0,2.8911564625850303,0.0686,110,True,1.0,n.s.
+llava15,DoM-Gated,SAVE-style,HallusionBench,VS,F1,1.145774248440155,-0.1823448621227893,2.7512374518562273,0.1146,57,True,1.0,n.s.
+llava15,DoM-Gated,SAVE-style,HallusionBench,VS,Accuracy,0.9293680297397771,-0.1834946708041029,2.135922330097088,0.1388,57,True,1.0,n.s.
+llava15,DoM-Gated,SAVE-style,MME,color,F1,1.7186793306196364,0.0,5.396825396825392,0.709,29,True,1.0,n.s.
+llava15,DoM-Gated,SAVE-style,MME,color,Accuracy,1.7241379310344769,0.0,5.172413793103459,0.7286,29,True,1.0,n.s.
+llava15,DoM-Gated,SAVE-style,MME,count,F1,0.0,0.0,0.0,1.0,30,True,1.0,n.s.
+llava15,DoM-Gated,SAVE-style,MME,count,Accuracy,0.0,0.0,0.0,1.0,30,True,1.0,n.s.
+llava15,DoM-Gated,SAVE-style,MME,existence,F1,0.0,0.0,0.0,1.0,27,True,1.0,n.s.
+llava15,DoM-Gated,SAVE-style,MME,existence,Accuracy,0.0,0.0,0.0,1.0,27,True,1.0,n.s.
+llava15,DoM-Gated,SAVE-style,MME,position,F1,0.0,0.0,0.0,1.0,30,True,1.0,n.s.
+llava15,DoM-Gated,SAVE-style,MME,position,Accuracy,0.0,0.0,0.0,1.0,30,True,1.0,n.s.
+llava15,DoM-Gated,SAVE-style,POPE,adversarial,F1,-0.1408711359108139,-0.3560438774155937,0.0734283322712091,0.1922,500,True,1.0,n.s.
+llava15,DoM-Gated,SAVE-style,POPE,adversarial,Accuracy,-0.2666666666666657,-0.5333333333333314,-0.03333333333333144,0.0492,500,True,1.0,n.s.
+llava15,DoM-Gated,SAVE-style,POPE,popular,F1,-0.06838583943418541,-0.27361459291988516,0.13851543221730678,0.5108,500,True,1.0,n.s.
+llava15,DoM-Gated,SAVE-style,POPE,popular,Accuracy,-0.13333333333333997,-0.36666666666666003,0.09999999999999432,0.2884,500,True,1.0,n.s.
+llava15,DoM-Gated,SAVE-style,POPE,random,F1,-0.0577314648460856,-0.26232359734285815,0.1590219555277425,0.5876,500,True,1.0,n.s.
+llava15,DoM-Gated,SAVE-style,POPE,random,Accuracy,-0.09999999999999432,-0.3333333333333286,0.10000000000000853,0.4574,500,True,1.0,n.s.
+llava15,DoM-Gated,SAVE-style,CHAIR,captioning,CHAIR_i,-9.422333858315564,-11.079219463608043,-7.736676214748008,0.0,500,False,0.0,OURS BETTER
+llava15,DoM-Gated,SAVE-style,CHAIR,captioning,CHAIR_s,-21.599999999999994,-25.799999999999997,-17.4,0.0,500,False,0.0,OURS BETTER
+llava15,DoM-Gated,SAVE-style,CHAIR,captioning,Recall,-6.134020618556704,-7.624946805902047,-4.621576697697567,0.0,500,True,0.0,OURS WORSE
+llava15,DoM-Gated,SSL-style,HallusionBench,VD,F1,-0.24256575931079283,-0.7754030689729394,0.0,0.7264,110,True,1.0,n.s.
+llava15,DoM-Gated,SSL-style,HallusionBench,VD,Accuracy,-0.16920473773265599,-0.5395926502041638,0.0,0.7208,110,True,1.0,n.s.
+llava15,DoM-Gated,SSL-style,HallusionBench,VS,F1,-0.2359835286664591,-0.7667367859653108,0.0,0.7234,57,True,1.0,n.s.
+llava15,DoM-Gated,SSL-style,HallusionBench,VS,Accuracy,-0.185873605947954,-0.6097560975609753,0.0,0.7316,57,True,1.0,n.s.
+llava15,DoM-Gated,SSL-style,MME,color,F1,0.0,0.0,0.0,1.0,29,True,1.0,n.s.
+llava15,DoM-Gated,SSL-style,MME,color,Accuracy,0.0,0.0,0.0,1.0,29,True,1.0,n.s.
+llava15,DoM-Gated,SSL-style,MME,count,F1,0.0,0.0,0.0,1.0,30,True,1.0,n.s.
+llava15,DoM-Gated,SSL-style,MME,count,Accuracy,0.0,0.0,0.0,1.0,30,True,1.0,n.s.
+llava15,DoM-Gated,SSL-style,MME,existence,F1,0.0,0.0,0.0,1.0,27,True,1.0,n.s.
+llava15,DoM-Gated,SSL-style,MME,existence,Accuracy,0.0,0.0,0.0,1.0,27,True,1.0,n.s.
+llava15,DoM-Gated,SSL-style,MME,position,F1,0.0,0.0,0.0,1.0,30,True,1.0,n.s.
+llava15,DoM-Gated,SSL-style,MME,position,Accuracy,0.0,0.0,0.0,1.0,30,True,1.0,n.s.
+llava15,DoM-Gated,SSL-style,POPE,adversarial,F1,-0.011501201314501941,-0.10334121769031306,0.08411615412505569,0.838,500,True,1.0,n.s.
+llava15,DoM-Gated,SSL-style,POPE,adversarial,Accuracy,-0.03333333333333144,-0.1666666666666572,0.06666666666667709,0.797,500,True,1.0,n.s.
+llava15,DoM-Gated,SSL-style,POPE,popular,F1,0.009642260241037093,-0.10598895823679122,0.1271060714182159,0.933,500,True,1.0,n.s.
+llava15,DoM-Gated,SSL-style,POPE,popular,Accuracy,0.0,-0.13333333333332575,0.13333333333333997,1.0,500,True,1.0,n.s.
+llava15,DoM-Gated,SSL-style,POPE,random,F1,0.007512573790407373,-0.08710932445890762,0.11014894716072376,0.9862,500,True,1.0,n.s.
+llava15,DoM-Gated,SSL-style,POPE,random,Accuracy,0.0,-0.09999999999999432,0.09999999999999432,1.0,500,True,1.0,n.s.
+llava15,DoM-Gated,SSL-style,CHAIR,captioning,CHAIR_i,-6.023140363290526,-7.992307899444376,-4.092665395682231,0.0,500,False,0.0,OURS BETTER
+llava15,DoM-Gated,SSL-style,CHAIR,captioning,CHAIR_s,-11.0,-15.600000000000001,-6.400000000000006,0.0,500,False,0.0,OURS BETTER
+llava15,DoM-Gated,SSL-style,CHAIR,captioning,Recall,-0.3092783505154699,-2.0334763245165948,1.465220643231109,0.7438,500,True,0.7438,n.s.
+llava15,MAS-Entropy,Base,POPE,adversarial,F1,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,MAS-Entropy,Base,POPE,adversarial,Accuracy,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,MAS-Entropy,Base,CHAIR,captioning,CHAIR_i,-4.471688243451155,-5.987580639864076,-2.979199621995083,0.0,500,False,0.0,OURS BETTER
+llava15,MAS-Entropy,Base,CHAIR,captioning,CHAIR_s,-8.199999999999996,-11.800000000000004,-4.600000000000001,0.0,500,False,0.0,OURS BETTER
+llava15,MAS-Entropy,Base,CHAIR,captioning,Recall,-4.587628865979383,-5.985583530856868,-3.2051033591731266,0.0,500,True,0.0,OURS WORSE
+llava15,MAS-Entropy,DoM-Gated,POPE,adversarial,F1,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,MAS-Entropy,DoM-Gated,POPE,adversarial,Accuracy,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,MAS-Entropy,DoM-Gated,CHAIR,captioning,CHAIR_i,5.287362504370275,3.7317459133905735,6.791598076409711,0.0,500,False,0.0,OURS WORSE
+llava15,MAS-Entropy,DoM-Gated,CHAIR,captioning,CHAIR_s,12.0,8.0,15.800000000000004,0.0,500,False,0.0,OURS WORSE
+llava15,MAS-Entropy,DoM-Gated,CHAIR,captioning,Recall,1.2371134020618655,-0.15699204209986029,2.641187049635447,0.0916,500,True,0.2748,n.s.
+llava15,MAS-Entropy,DoM-MAS,POPE,adversarial,F1,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,MAS-Entropy,DoM-MAS,POPE,adversarial,Accuracy,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,MAS-Entropy,DoM-MAS,CHAIR,captioning,CHAIR_i,5.642867314713651,3.9611428387807153,7.3173357548544775,0.0,500,False,0.0,OURS WORSE
+llava15,MAS-Entropy,DoM-MAS,CHAIR,captioning,CHAIR_s,14.600000000000001,10.600000000000001,18.6,0.0,500,False,0.0,OURS WORSE
+llava15,MAS-Entropy,DoM-MAS,CHAIR,captioning,Recall,4.948453608247419,3.497934208718516,6.376625426506533,0.0,500,True,0.0,OURS BETTER
+llava15,MAS-Entropy,MAS-Fixed,POPE,adversarial,F1,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,MAS-Entropy,MAS-Fixed,POPE,adversarial,Accuracy,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,MAS-Entropy,MAS-Fixed,CHAIR,captioning,CHAIR_i,0.17319826027757657,-0.6214732223296696,0.9270761685157444,0.6554,500,False,0.938,n.s.
+llava15,MAS-Entropy,MAS-Fixed,CHAIR,captioning,CHAIR_s,0.6000000000000014,-1.6000000000000014,2.799999999999997,0.6462,500,False,1.0,n.s.
+llava15,MAS-Entropy,MAS-Fixed,CHAIR,captioning,Recall,0.4639175257731978,-0.2063983488132095,1.1657522342701556,0.2024,500,True,0.4048,n.s.
+llava15,MAS-Entropy,Random-MAS,POPE,adversarial,F1,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,MAS-Entropy,Random-MAS,POPE,adversarial,Accuracy,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,MAS-Entropy,Random-MAS,CHAIR,captioning,CHAIR_i,-4.484096166065623,-6.0321328628285285,-2.9481679496339996,0.0,500,False,0.0,OURS BETTER
+llava15,MAS-Entropy,Random-MAS,CHAIR,captioning,CHAIR_s,-8.399999999999999,-12.0,-4.800000000000004,0.0,500,False,0.0,OURS BETTER
+llava15,MAS-Entropy,Random-MAS,CHAIR,captioning,Recall,-4.536082474226802,-5.9493483108340985,-3.1199633259390067,0.0,500,True,0.0,OURS WORSE
+llava15,MAS-Entropy,SAE-Subtract,POPE,adversarial,F1,-0.17693485271372822,-0.33066042409851376,-0.02390850523597195,0.0224,500,True,0.1792,n.s.
+llava15,MAS-Entropy,SAE-Subtract,POPE,adversarial,Accuracy,-0.2666666666666657,-0.5,-0.06666666666667709,0.0098,500,True,0.0784,n.s.
+llava15,MAS-Entropy,SAE-Subtract,CHAIR,captioning,CHAIR_i,-1.8353231956654454,-3.5428221045566195,-0.10282354273235887,0.0356,500,False,0.1068,n.s.
+llava15,MAS-Entropy,SAE-Subtract,CHAIR,captioning,CHAIR_s,-1.1999999999999957,-5.400000000000006,3.1999999999999957,0.624,500,False,1.0,n.s.
+llava15,MAS-Entropy,SAE-Subtract,CHAIR,captioning,Recall,-2.010309278350519,-3.502356969811144,-0.47261506377080276,0.011,500,True,0.044,OURS WORSE
+llava15,MAS-Entropy,SAVE-style,POPE,adversarial,F1,-0.1408711359108139,-0.3524925944816271,0.07297134029576498,0.1902,500,True,1.0,n.s.
+llava15,MAS-Entropy,SAVE-style,POPE,adversarial,Accuracy,-0.2666666666666657,-0.5333333333333314,0.0,0.0566,500,True,0.3962,n.s.
+llava15,MAS-Entropy,SAVE-style,CHAIR,captioning,CHAIR_i,-4.134971353945289,-5.659110052840308,-2.626894913090908,0.0,500,False,0.0,OURS BETTER
+llava15,MAS-Entropy,SAVE-style,CHAIR,captioning,CHAIR_s,-9.599999999999994,-13.400000000000006,-5.799999999999997,0.0,500,False,0.0,OURS BETTER
+llava15,MAS-Entropy,SAVE-style,CHAIR,captioning,Recall,-4.896907216494839,-6.400420371919553,-3.4427510464239792,0.0,500,True,0.0,OURS WORSE
+llava15,MAS-Entropy,SSL-style,POPE,adversarial,F1,-0.011501201314501941,-0.105888321720996,0.08446880464291018,0.8484,500,True,1.0,n.s.
+llava15,MAS-Entropy,SSL-style,POPE,adversarial,Accuracy,-0.03333333333333144,-0.1666666666666572,0.06666666666667709,0.7944,500,True,1.0,n.s.
+llava15,MAS-Entropy,SSL-style,CHAIR,captioning,CHAIR_i,-0.735777858920251,-2.706376590689953,1.2409071718153024,0.469,500,False,0.938,n.s.
+llava15,MAS-Entropy,SSL-style,CHAIR,captioning,CHAIR_s,1.0,-3.4000000000000057,5.600000000000001,0.6908,500,False,1.0,n.s.
+llava15,MAS-Entropy,SSL-style,CHAIR,captioning,Recall,0.9278350515463956,-0.9529323430280033,2.79692262258152,0.345,500,True,0.4048,n.s.

@@ -1,0 +1,15 @@
+{
+  "quantile": 0.7,
+  "alpha": 4.0,
+  "ssl_strength": 0.4,
+  "save_strength": 10.0,
+  "selection_rule": "min CHAIR_i s.t. F1 >= base-1pt and recall >= 0.9*base (gate_cal images)",
+  "mas_meets_constraints": true,
+  "mas_reduces_calibration_chair": true,
+  "base_calibration": {
+    "F1": 93.75,
+    "CHAIR_i": 31.16883116883117,
+    "CHAIR_s": 67.5,
+    "Recall": 81.45161290322581
+  }
+}

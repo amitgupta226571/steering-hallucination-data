@@ -1,0 +1,3 @@
+method,median_s_per_caption,mean_new_tokens
+Base,7.642503291500134,112.88
+DoM-Gated,7.962700821999988,113.746

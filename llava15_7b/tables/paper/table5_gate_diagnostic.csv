@@ -1,0 +1,4 @@
+Direction,AUROC in-sample,AUROC held-out,Fires on halluc. (q=0.7),Fires on grounded (q=0.7)
+SAE latent,0.734,0.705,56.1%,30.0%
+Difference of means,0.883,0.842,84.9%,30.0%
+Random,0.582,0.603,42.2%,30.0%

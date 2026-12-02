@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering
+\small
+\caption{CHAIR on 500 COCO val2014 images (LLaVA-1.5-7B, NF4, greedy, 128 new tokens). * strength compared on the test images: trade-off curve only. \textsuperscript{\dag} our reimplementation.}
+\label{tab:table1_chair_main}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Method & Steering & CHAIR\_i $\downarrow$ & CHAIR\_s $\downarrow$ & Recall $\uparrow$ & Objects/cap & Words/cap & Yes/No changed \\
+\midrule
+Base model & -- & 27.21 & 62.4 & 76.80 & 4.39 & 86.4 & -- \\
+Gated, random direction & gated & 27.22 & 62.6 & 76.75 & 4.39 & 86.2 & 0/3,000 \\
+SAVE-style\textsuperscript{\dag} & always on & 26.87 & 63.8 & 77.11 & 4.38 & 87.1 & 67/10,361 \\
+SSL-style\textsuperscript{\dag} & always on & 23.47 & 53.2 & 71.29 & 3.87 & 87.0 & 11/10,361 \\
+SAE subtraction & ungated & 24.57 & 55.4 & 74.23 & 4.11 & 85.0 & 10/3,000 \\
+MAS-Entropy (SAE) & gated & 22.74 & 54.2 & 72.22 & 3.91 & 86.5 & 0/3,000 \\
+MAS-Fixed (SAE) & gated & 22.57 & 53.6 & 71.75 & 3.88 & 86.5 & 0/24,577 \\
+Gated DoM, q0.7, $\alpha$4 & gated & 17.10 & 39.6 & 67.27 & 3.42 & 85.5 & 0/3,000 \\
+DoM-Gated, calibrated (q0.7, $\alpha$1) & gated & 17.45 & 42.2 & 70.98 & 3.61 & 86.4 & 0/24,577 \\
+Gated DoM, q0.9, $\alpha$4* & gated & 23.39 & 54.6 & 75.05 & 4.10 & 86.7 & n/a \\
+Gated DoM, q0.7, $\alpha$2* & gated & 16.96 & 41.8 & 67.42 & 3.42 & 86.0 & n/a \\
+\bottomrule
+\end{tabular}
+\end{table}

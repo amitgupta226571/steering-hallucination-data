@@ -1,0 +1,17 @@
+Model,Ours,Competitor,Suite,Split,Metric,Gain_F1_pp,CI_low,CI_high,p_raw,Clusters,Higher_is_better,p_holm,Verdict
+llava15,MAS-Fixed,Base,POPE,adversarial,F1,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,MAS-Fixed,Base,POPE,popular,F1,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,MAS-Fixed,Base,POPE,random,F1,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,MAS-Fixed,DoM-Gated,POPE,adversarial,F1,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,MAS-Fixed,DoM-Gated,POPE,popular,F1,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,MAS-Fixed,DoM-Gated,POPE,random,F1,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,MAS-Fixed,DoM-MAS,POPE,adversarial,F1,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,MAS-Fixed,MAS-Entropy,POPE,adversarial,F1,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,MAS-Fixed,Random-MAS,POPE,adversarial,F1,0.0,0.0,0.0,1.0,500,True,1.0,n.s.
+llava15,MAS-Fixed,SAE-Subtract,POPE,adversarial,F1,-0.17693485271372822,-0.3335740283720245,-0.0239774972720394,0.021,500,True,1.0,n.s.
+llava15,MAS-Fixed,SAVE-style,POPE,adversarial,F1,-0.1408711359108139,-0.35329807398041774,0.07239808372929274,0.1924,500,True,1.0,n.s.
+llava15,MAS-Fixed,SAVE-style,POPE,popular,F1,-0.06838583943418541,-0.27808836546797727,0.13702818992093913,0.5058,500,True,1.0,n.s.
+llava15,MAS-Fixed,SAVE-style,POPE,random,F1,-0.0577314648460856,-0.26775644338526733,0.15397419347307628,0.5944,500,True,1.0,n.s.
+llava15,MAS-Fixed,SSL-style,POPE,adversarial,F1,-0.011501201314501941,-0.09624716749246325,0.08385536200284349,0.8484,500,True,1.0,n.s.
+llava15,MAS-Fixed,SSL-style,POPE,popular,F1,0.009642260241037093,-0.10588369277149852,0.1339136203627859,0.9342,500,True,1.0,n.s.
+llava15,MAS-Fixed,SSL-style,POPE,random,F1,0.007512573790407373,-0.08696550880506955,0.10984296917006091,0.9582,500,True,1.0,n.s.

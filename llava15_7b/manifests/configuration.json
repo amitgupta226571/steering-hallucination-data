@@ -1,0 +1,45 @@
+{
+  "pipeline_version": "mas_revision_2026_09_30_v1",
+  "mode": "final",
+  "model_key": "llava15",
+  "seed": 42,
+  "quantization": "NF4-double-fp16",
+  "train_images": 1000,
+  "sae_val_images": 200,
+  "feature_cal_images": 200,
+  "gate_cal_images": 200,
+  "harvest_tokens": 128,
+  "caption_tokens": 128,
+  "binary_tokens": 16,
+  "sae_expansion": 8,
+  "sae_k": 32,
+  "sae_steps": 15000,
+  "sae_batch": 2048,
+  "sae_lr": 0.0003,
+  "grounded_quantile": 0.95,
+  "gate_quantile_grid": [
+    0.5,
+    0.7,
+    0.8,
+    0.9
+  ],
+  "alpha_grid": [
+    1.0,
+    2.0,
+    4.0,
+    8.0
+  ],
+  "ssl_strength_grid": [
+    0.2,
+    0.4,
+    0.8
+  ],
+  "save_strength_grid": [
+    5.0,
+    10.0,
+    20.0
+  ],
+  "cal_binary_n": 200,
+  "cal_caption_n": 40,
+  "qwen_max_pixels": 401408
+}

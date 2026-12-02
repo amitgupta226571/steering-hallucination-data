@@ -1,0 +1,8 @@
+{
+  "mode": "final",
+  "validation_tokens": 21065,
+  "reconstruction_mse": 0.07499851269363197,
+  "explained_variance": 0.8849199404106443,
+  "mean_active_features": 32.0,
+  "inactive_fraction_on_this_validation_set": 0.471038818359375
+}

@@ -1,0 +1,21 @@
+{
+  "model_id": "llava-hf/llava-1.5-7b-hf",
+  "precision": "fp16",
+  "quantile": 0.7,
+  "alpha": 1.0,
+  "thresholds": {
+    "17": 0.0011278538731858134,
+    "18": 0.004662466235458851,
+    "19": -0.0047849444672465324,
+    "20": -0.0002757271286100149
+  },
+  "center": 19,
+  "layers": [
+    17,
+    18,
+    19,
+    20
+  ],
+  "source_directions": "/kaggle/input/notebooks/<user>/final-mas-llava15-v3/mas_revision/llava15/final/checkpoints/directions.pt",
+  "source_settings": "/kaggle/input/notebooks/<user>/final-mas-llava15-v3/mas_revision/llava15/final/checkpoints/selected_dom.json"
+}

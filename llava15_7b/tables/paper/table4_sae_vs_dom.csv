@@ -1,0 +1,13 @@
+MAS-Fixed (SAE) vs,Metric,Δ (pts),95% CI,p,Verdict
+DoM-q0.7-a1.0 (recall-matched),CHAIR_i,+5.11,"[+3.60, +6.66]",<0.001,SAE worse
+DoM-q0.7-a1.0 (recall-matched),CHAIR_s,+11.40,"[+7.60, +15.20]",<0.001,SAE worse
+DoM-q0.7-a1.0 (recall-matched),Recall,+0.77,"[-0.65, +2.14]",0.301,n.s.
+"DoM-MAS (q0.7,a4)",CHAIR_i,+5.47,"[+3.85, +7.07]",<0.001,SAE worse
+"DoM-MAS (q0.7,a4)",CHAIR_s,+14.00,"[+10.00, +18.00]",<0.001,SAE worse
+"DoM-MAS (q0.7,a4)",Recall,+4.48,"[+3.04, +5.91]",<0.001,SAE better
+DoM-q0.7-a2.0,CHAIR_i,+5.61,"[+3.99, +7.22]",<0.001,SAE worse
+DoM-q0.7-a2.0,CHAIR_s,+11.80,"[+8.00, +15.60]",<0.001,SAE worse
+DoM-q0.7-a2.0,Recall,+4.33,"[+2.89, +5.75]",<0.001,SAE better
+DoM-q0.9-a4.0,CHAIR_i,-0.82,"[-2.22, +0.60]",0.261,n.s.
+DoM-q0.9-a4.0,CHAIR_s,-1.00,"[-4.60, +2.80]",0.632,n.s.
+DoM-q0.9-a4.0,Recall,-3.30,"[-4.55, -2.06]",<0.001,SAE worse

@@ -1,0 +1,12 @@
+Method,Suite,Compared,Answers_changed,Changed_%
+MAS-Fixed,POPE,3000,0,0.0
+DoM-Gated,POPE,9000,20,0.22
+DoM-Gated,MME,232,0,0.0
+DoM-Gated,HallusionBench,1129,2,0.18
+DoM-Gated,AMBER,14216,23,0.16
+SSL-style,POPE,3000,10,0.33
+SAVE-style,POPE,3000,5,0.17
+MAS-Entropy,POPE,3000,0,0.0
+DoM-MAS,POPE,3000,0,0.0
+Random-MAS,POPE,3000,1,0.03
+SAE-Subtract,POPE,3000,14,0.47
